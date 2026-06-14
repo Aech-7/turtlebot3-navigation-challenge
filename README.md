@@ -49,10 +49,10 @@ Teams will be evaluated based on:
 
 Recommended:
 
-* Ubuntu 22.04 LTS
-* ROS 2 Humble
-* Gazebo Classic
-* TurtleBot3 Burger
+- Ubuntu 22.04 LTS
+- ROS 2 Humble Hawksbill
+- Gazebo Classic 11.10.2
+- TurtleBot3 Simulation Packages
 
 ---
 
@@ -67,7 +67,8 @@ Follow the official installation guide:
 Verify installation:
 
 ```bash
-ros2 --version
+source /opt/ros/humble/setup.bash
+echo $ROS_DISTRO
 ```
 
 ---
@@ -89,7 +90,7 @@ ros-humble-turtlebot3-simulations
 Add the following line to your `.bashrc`:
 
 ```bash
-echo "export TURTLEBOT3_MODEL=burger" >> ~/.bashrc
+echo "export TURTLEBOT3_MODEL=waffle_pi" >> ~/.bashrc
 source ~/.bashrc
 ```
 
@@ -102,7 +103,7 @@ echo $TURTLEBOT3_MODEL
 Expected output:
 
 ```text
-burger
+waffle_pi
 ```
 
 ---
